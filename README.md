@@ -83,7 +83,7 @@ The boost converter and MPPT controller were evaluated under a load change durin
 
 **MPPT Transient Response and Analysis**
 
-![MPPT Transient Response](Task_2/report_figures/mppt%20trainsient%20response%20%26%20analysis.png)
+![MPPT Transient Response](Task_2/report_figures/mppt%20transient%20response%20%26%20analysis.png)
 
 **Key observations:**
 - Before the load change, PV power was approximately 302.72 W.
